@@ -126,6 +126,16 @@ export const musicVideoCommercials = [
     duration: "1:32",
     company: "JamSocial",
     companySlug: "jamsocial"
+  },
+  {
+    id: 24,
+    title: "Allstate Spray Foam - 90s Rap Video",
+    thumbnail: "/thumbnails/music-video-commercials/allstate-90s-rap-video.jpg",
+    videoPath: "/videos/music-video-commercials/Allstate-90s-Rap-Video.mp4",
+    artist: "Allstate Spray Foam",
+    duration: "2:46",
+    company: "Allstate Spray Foam",
+    companySlug: "allstate-spray-foam"
   }
 ]
 
