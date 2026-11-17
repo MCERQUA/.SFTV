@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // short commit id for the client error beacon (Netlify sets COMMIT_REF at build time; "dev" locally)
+  env: { NEXT_PUBLIC_BUILD_ID: (process.env.COMMIT_REF || "dev").slice(0, 8) },
   eslint: {
     ignoreDuringBuilds: true,
   },
