@@ -136,6 +136,16 @@ export const musicVideoCommercials = [
     duration: "2:46",
     company: "Allstate Spray Foam",
     companySlug: "allstate-spray-foam"
+  },
+  {
+    id: 25,
+    title: "Allstate Spray Foam - Foam Mansion",
+    thumbnail: "/thumbnails/music-video-commercials/allstate-foam-mansion-music-video.jpg",
+    videoPath: "/videos/music-video-commercials/Allstate-Foam-Mansion-Music-Video.mp4",
+    artist: "Allstate Spray Foam",
+    duration: "2:31",
+    company: "Allstate Spray Foam",
+    companySlug: "allstate-spray-foam"
   }
 ]
 
