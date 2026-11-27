@@ -25,3 +25,7 @@ Use this tracker to capture the current status of major workstreams. Update the 
 ## Changelog
 - **2025-10-10:** Updated tracker to reflect actual project state. Most core features complete. AI video generation blocked on HuggingFace API format issues. Added requirements for documenting failed attempts.
 - **2025-02-14:** Seeded tracker with baseline statuses and created documentation hub.
+
+## 2026-11-27 - Allstate music videos live
+Music Video Commercials carousel (lib/video-data.ts) now holds Allstate Spray Foam - 90s Rap Video (id 24, live since 2026-11-15, byte-identical to allstate-90s-rap-video-FINAL-v1-share-1080-v2) and Allstate Spray Foam - Foam Mansion (id 25, commit 8fdbc9a; web encode of allstate-musicvideo-foam-mansion-s1-FINAL-v1-9x16.mp4 sha e5732de5). Videos are files in git under public/videos/ (keep each under 100 MB for GitHub).
+Build note: node_modules here is root-owned and empty; verify builds in a scratch copy (pnpm install; pnpm build).
